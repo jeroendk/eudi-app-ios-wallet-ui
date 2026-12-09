@@ -12,7 +12,7 @@ let package = Package(
   ],
   dependencies: [
     .package(url: "https://github.com/jeroendk/eudi-lib-ios-iso18013-security.git", exact: "0.31.3001"),
-    .package(url: "https://github.com/jeroendk/eudi-lib-ios-wallet-kit.git", exact: "0.62.2001"),
+    .package(url: "https://github.com/jeroendk/eudi-lib-ios-wallet-kit.git", exact: "0.62.2002"),
     .package(url: "https://github.com/apple/swift-certificates.git", from: "1.21.0"),
     .package(
       name: "logic-resources",
